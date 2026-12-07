@@ -289,6 +289,10 @@
 
         document.getElementById("no").addEventListener("click", function () {
           ask.style.display = "none";
+fetch("https://ntfy.sh/kynan_ad1", {
+  method: "POST",
+  body: "She said NO 💔"
+});
           lose.style.display = "flex";
           document
             .getElementById("back")
